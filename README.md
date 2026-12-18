@@ -1,4 +1,4 @@
-# Largest Monotonically Increasing Subsequence (LMIS)
+# Praktikum 1 - Largest Monotonically Increasing Subsequence (LMIS)
 
 ## Kelompok 6
 | NRP | Nama |

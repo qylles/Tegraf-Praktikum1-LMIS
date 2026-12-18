@@ -23,3 +23,12 @@ Program menggunakan struktur data tree untuk membentuk kemungkinan subsequence y
 7. Jika ditemukan jalur yang lebih panjang, solusi sebelumnya diganti. Jika panjangnya sama, solusi ditambahkan.
 8. Program melakukan backtracking untuk melanjutkan penelusuran cabang lain.
 9. Program menampilkan deret input, panjang subsequence terpanjang, jumlah solusi, dan seluruh solusi yang ditemukan.
+
+## Contoh Input
+4 1 13 7 0 2 8 11 3
+
+## Output
+- Deret bilangan input
+- Panjang LMIS
+- Jumlah solusi
+- Seluruh subsequence dengan panjang maksimum

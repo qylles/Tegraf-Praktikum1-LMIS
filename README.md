@@ -25,7 +25,9 @@ Program menggunakan struktur data tree untuk membentuk kemungkinan subsequence y
 9. Program menampilkan deret input, panjang subsequence terpanjang, jumlah solusi, dan seluruh solusi yang ditemukan.
 
 ## Contoh Input
+```text
 4 1 13 7 0 2 8 11 3
+```
 
 ## Output
 - Deret bilangan input
